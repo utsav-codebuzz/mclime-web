@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plan - M'Clime</title>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link rel="stylesheet" href="assets/styles/common.css" />
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="assets/styles/plan-styles.css" />
+    <link rel="stylesheet" href="components/logout-modal/logout-modal.css" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="/assets/images/logos/white_logo_without_bg.svg"
+    />
+  </head>
+
+  <body>
+    <div class="dashboard-wrapper">
+      <button
+        class="mobile-menu-toggle"
+        id="mobileMenuToggle"
+        style="display: none"
+      >
+        <i data-feather="menu"></i>
+      </button>
+
+      <aside class="sidebar" id="sidebar">
+        <div class="logo-container">
+          <div class="logo-wrapper">
+            <img
+              src="assets/images/logos/logo_without_bg.svg"
+              alt="M'Clime Logo"
+              class="logo-img"
+            />
+            <span class="logo-text">M'Clime</span>
+          </div>
+
+          <button class="toggle-btn" id="toggleBtn">
+            <img
+              src="assets/images/sidebar/collpsed.svg"
+              alt="Toggle Sidebar"
+              class="toggle-icon"
+            />
+          </button>
+
+          <div class="tooltip">M'Clime</div>
+        </div>
+
+        <button class="btn-add-new">
+          <img src="assets/images/sidebar/plus.svg" alt="Add New" />
+          <span>Add New</span>
+          <div class="tooltip">Add New</div>
+        </button>
+
+        <nav>
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a href="home.html" class="nav-link">
+                <span class="icon-bg"
+                  ><img src="assets/images/sidebar/home.svg" alt="Home"
+                /></span>
+                <span class="nav-text">Home</span>
+                <div class="tooltip">Home</div>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="mydrive.html" class="nav-link">
+                <span class="icon-bg"
+                  ><img src="assets/images/sidebar/drive.svg" alt="My Drive"
+                /></span>
+                <span class="nav-text">My Drive</span>
+                <div class="tooltip">My Drive</div>
+              </a>
+            </li>
+            <li class="nav-divider"></li>
+
+            <li class="nav-item">
+              <a href="starred.html" class="nav-link">
+                <span class="icon-bg"
+                  ><img src="assets/images/sidebar/starred.svg" alt="Starred"
+                /></span>
+                <span class="nav-text">Starred</span>
+                <div class="tooltip">Starred</div>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="bin.html" class="nav-link">
+                <span class="icon-bg"
+                  ><img src="assets/images/sidebar/bin.svg" alt="Bin"
+                /></span>
+                <span class="nav-text">Bin</span>
+                <div class="tooltip">Bin</div>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="storage.html" class="nav-link">
+                <span class="icon-bg"
+                  ><img src="assets/images/sidebar/storages.svg" alt="Storage"
+                /></span>
+                <span class="nav-text">Storage</span>
+                <div class="tooltip">Storage</div>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="sidebar-upgrade">
+          <a href="plan.html" class="nav-link upgrade-link">
+            <div class="upgrade-card">
+              <div class="upgrade-left">
+                <img
+                  src="assets/images/sidebar/upgrade_plan.svg"
+                  alt="Upgrade"
+                  class="upgrade-icon"
+                />
+                <div class="upgrade-text">
+                  <div class="upgrade-title">Upgrade Plan</div>
+                  <div class="upgrade-subtitle">
+                    Get Storage
+                    <img
+                      src="/assets/images/sidebar/get_storage.svg"
+                      alt="get_storage"
+                      width="14"
+                      height="14"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div class="upgrade-progress">
+                <svg width="50" height="50" viewBox="0 0 36 36">
+                  <circle
+                    cx="18"
+                    cy="18"
+                    r="16"
+                    fill="none"
+                    stroke="#EBF2FC"
+                    stroke-width="3"
+                  />
+                  <circle
+                    cx="18"
+                    cy="18"
+                    r="16"
+                    fill="none"
+                    stroke="#3A81E4"
+                    stroke-width="3"
+                    stroke-dasharray="64 100"
+                    stroke-linecap="round"
+                    transform="rotate(-90 18 18)"
+                  />
+                  <text
+                    x="50%"
+                    y="54%"
+                    text-anchor="middle"
+                    font-size="9"
+                    fill="var(--primary)"
+                    font-weight="600"
+                  >
+                    64%
+                  </text>
+                </svg>
+              </div>
+            </div>
+          </a>
+
+          <div class="tooltip">Upgrade Plan</div>
+        </div>
+      </aside>
+
+      <main class="main-content" id="mainContent">
+        <div class="main-card">
+          <header class="header storage-header">
+            <div class="storage-left">
+              <img
+                src="assets/images/header/storage.svg"
+                alt="Storage"
+                class="storage-icon"
+              />
+              <div class="storage-info">
+                <div class="storage-text">
+                  <span class="header-title">Basic Storage</span>
+                  <span class="header-storage">50GB / 100GB</span>
+                </div>
+                <div class="storage-bar">
+                  <span class="storage-progress" style="width: 50%"></span>
+                </div>
+              </div>
+            </div>
+            <div class="storage-actions">
+              <div class="custom-dropdown help-dropdown">
+                <button class="dropdown-btn icon-btn" type="button">
+                  <img
+                    src="assets/images/header/question.svg"
+                    alt="Help"
+                    width="30"
+                    height="30"
+                  />
+                </button>
+                <ul class="dropdown-menu help-menu">
+                  <li><a href="privacypolicy.html">Privacy Policy</a></li>
+                  <li><a href="termsofuse.html">Terms of Use</a></li>
+                  <li><a href="#contact">Contact Us</a></li>
+                  <li><a href="#feedback">Send Feedback</a></li>
+                </ul>
+              </div>
+              <div class="custom-dropdown profile-dropdown">
+                <button class="dropdown-btn icon-btn" type="button">
+                  <img
+                    src="assets/images/header/profile.svg"
+                    alt="Profile"
+                    class="profile-img"
+                  />
+                </button>
+                <ul class="dropdown-menu profile-menu">
+                  <li><a href="editprofile.html">Edit Profile</a></li>
+                  <li><a href="changepassword.html">Change Password</a></li>
+                  <li><a href="#" data-logout="true">Logout</a></li>
+                </ul>
+              </div>
+            </div>
+          </header>
+
+          <div class="plan-content">
+            <div class="plan-header">
+              <img src="assets/images/logos/main_logo.svg" alt="Premium" />
+              <h1 class="plan-title">Get More Storage</h1>
+              <p class="plan-subtitle">
+                M'Clime accounts come with 25 GB of storage, which is included
+                as part of the total storage offered in other subscription
+                plans.
+              </p>
+            </div>
+
+            <div class="plan-toggle-section">
+              <div class="plan-toggle">
+                <button class="toggle-btn active" data-period="monthly">
+                  Monthly
+                </button>
+                <button class="toggle-btn" data-period="annual">
+                  Annual
+                  <span class="save-badge">Save up to 15%</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="pricing-cards">
+              <div class="pricing-card lite-card">
+                <div class="card-header">
+                  <h3 class="card-title">Lite (50 GB)</h3>
+                  <div class="card-price">
+                    <span class="original-price">₹150</span>
+                    <span class="discounted-price">₹135</span>
+                    <span class="price-unit">/month</span>
+                  </div>
+                  <p class="card-offer">Save up to 10% with offer</p>
+                </div>
+                <hr class="flex-grow-1" />
+                <ul class="card-features">
+                  <li>
+                    <img src="assets/images/true.svg" alt="check" />
+                    <span>50 GB total storage</span>
+                  </li>
+                  <li>
+                    <img src="assets/images/true.svg" alt="check" />
+                    <span>Share storage with up to 2 others</span>
+                  </li>
+                  <li>
+                    <img src="assets/images/true.svg" alt="check" />
+                    <span>Limited drive access</span>
+                  </li>
+                  <li>
+                    <img src="assets/images/true.svg" alt="check" />
+                    <span>15 days bin data restore</span>
+                  </li>
+                  <li>
+                    <img src="assets/images/true.svg" alt="check" />
+                    <span>Limited AI searching per month</span>
+                  </li>
+                  <li>
+                    <img src="assets/images/true.svg" alt="check" />
+                    <span>Priority support (email)</span>
+                  </li>
+                </ul>
+
+                <button class="card-btn">
+                  Get Started <img src="assets/images/arrow.svg" alt="arrow" />
+                </button>
+              </div>
+
+              <div class="pricing-card standard-card featured">
+                <div class="popular-badge">MOST POPULAR</div>
+                <div class="card-header">
+                  <h3 class="card-title">Standard (100 GB)</h3>
+                  <div class="card-price">
+                    <span class="original-price">₹200</span>
+                    <span class="discounted-price">₹170</span>
+                    <span class="price-unit">/month</span>
+                  </div>
+                  <p class="card-offer">Save up to 15% with offer</p>
+                </div>
+                <hr class="flex-grow-1" />
+                <ul class="card-features">
+                  <li>
+                    <img src="assets/images/true.svg" alt="check" />
+                    <span>100 GB total storage</span>
+                  </li>
+                  <li>
+                    <img src="assets/images/true.svg" alt="check" />
+                    <span>Share storage with up to 5 others</span>
+                  </li>
+                  <li>
+                    <img src="assets/images/true.svg" alt="check" />
+                    <span>Limited drive access</span>
+                  </li>
+                  <li>
+                    <img src="assets/images/true.svg" alt="check" />
+                    <span>30 days bin data restore</span>
+                  </li>
+                  <li>
+                    <img src="assets/images/true.svg" alt="check" />
+                    <span>Limited AI searching per month</span>
+                  </li>
+                  <li>
+                    <img src="assets/images/true.svg" alt="check" />
+                    <span>Priority support (email + chat)</span>
+                  </li>
+                </ul>
+
+                <button class="card-btn btn-primary">
+                  Get Started <img src="assets/images/arrow.svg" alt="arrow" />
+                </button>
+              </div>
+
+              <div class="pricing-card enterprise-card">
+                <div class="card-header">
+                  <h3 class="card-title">Enterprise (250+ GB)</h3>
+                  <div class="card-price">
+                    <span class="discounted-price">Pay as You Use</span>
+                    <span class="price-unit">/month</span>
+                  </div>
+                  <p class="card-offer">Save up to 25% with offer</p>
+                </div>
+                <hr class="flex-grow-1" />
+                <ul class="card-features">
+                  <li>
+                    <img src="assets/images/true.svg" alt="check" />
+                    <span>Unlimited GB total storage</span>
+                  </li>
+                  <li>
+                    <img src="assets/images/true.svg" alt="check" />
+                    <span>Share storage with up to 10 others</span>
+                  </li>
+                  <li>
+                    <img src="assets/images/true.svg" alt="check" />
+                    <span>Unlimited drive access</span>
+                  </li>
+                  <li>
+                    <img src="assets/images/true.svg" alt="check" />
+                    <span>60 days bin data restore</span>
+                  </li>
+                  <li>
+                    <img src="assets/images/true.svg" alt="check" />
+                    <span>Unlimited AI searching per month</span>
+                  </li>
+                  <li>
+                    <img src="assets/images/true.svg" alt="check" />
+                    <span>24/7 Premium support</span>
+                  </li>
+                </ul>
+
+                <button class="card-btn">
+                  Contact Us <img src="assets/images/arrow.svg" alt="arrow" />
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="components/sidebar/sidebar.js"></script>
+    <script src="assets/scripts/dropdown/dropdown.js"></script>
+    <script src="components/logout-modal/logout-modal.js"></script>
+    <script src="assets/scripts/render-bin.js"></script>
+  </body>
+</html>

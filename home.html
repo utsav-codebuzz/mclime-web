@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home - M'Clime</title>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link rel="stylesheet" href="assets/styles/common.css" />
+    <link rel="stylesheet" href="assets/styles/home-styles.css" />
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="components/logout-modal/logout-modal.css" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="assets/images/logos/white_logo_without_bg.svg"
+    />
+  </head>
+
+  <body>
+    <div class="dashboard-wrapper">
+      <button
+        class="mobile-menu-toggle"
+        id="mobileMenuToggle"
+        style="display: none"
+      >
+        <i data-feather="menu"></i>
+      </button>
+
+      <aside class="sidebar" id="sidebar">
+        <div class="logo-container">
+          <div class="logo-wrapper">
+            <img
+              src="assets/images/logos/logo_without_bg.svg"
+              alt="M'Clime Logo"
+              class="logo-img"
+            />
+            <span class="logo-text">M'Clime</span>
+          </div>
+
+          <button class="toggle-btn" id="toggleBtn">
+            <img
+              src="assets/images/sidebar/collpsed.svg"
+              alt="Toggle Sidebar"
+              class="toggle-icon"
+            />
+          </button>
+
+          <div class="tooltip">M'Clime</div>
+        </div>
+
+        <button class="btn-add-new">
+          <img src="assets/images/sidebar/plus.svg" alt="Add New" />
+          <span>Add New</span>
+          <div class="tooltip">Add New</div>
+        </button>
+
+        <nav>
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a href="home.html" class="nav-link active">
+                <span class="icon-bg"
+                  ><img src="assets/images/sidebar/home.svg" alt="Home"
+                /></span>
+                <span class="nav-text">Home</span>
+                <div class="tooltip">Home</div>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="mydrive.html" class="nav-link">
+                <span class="icon-bg"
+                  ><img src="assets/images/sidebar/drive.svg" alt="My Drive"
+                /></span>
+                <span class="nav-text">My Drive</span>
+                <div class="tooltip">My Drive</div>
+              </a>
+            </li>
+            <li class="nav-divider"></li>
+
+            <li class="nav-item">
+              <a href="starred.html" class="nav-link">
+                <span class="icon-bg"
+                  ><img src="assets/images/sidebar/starred.svg" alt="Starred"
+                /></span>
+                <span class="nav-text">Starred</span>
+                <div class="tooltip">Starred</div>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="bin.html" class="nav-link">
+                <span class="icon-bg"
+                  ><img src="assets/images/sidebar/bin.svg" alt="Bin"
+                /></span>
+                <span class="nav-text">Bin</span>
+                <div class="tooltip">Bin</div>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="storage.html" class="nav-link">
+                <span class="icon-bg"
+                  ><img src="assets/images/sidebar/storages.svg" alt="Storage"
+                /></span>
+                <span class="nav-text">Storage</span>
+                <div class="tooltip">Storage</div>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="sidebar-upgrade">
+          <a href="plan.html" class="nav-link upgrade-link">
+            <div class="upgrade-card">
+              <div class="upgrade-left">
+                <img
+                  src="assets/images/sidebar/upgrade_plan.svg"
+                  alt="Upgrade"
+                  class="upgrade-icon"
+                />
+                <div class="upgrade-text">
+                  <div class="upgrade-title">Upgrade Plan</div>
+                  <div class="upgrade-subtitle">
+                    Get Storage
+                    <img
+                      src="/assets/images/sidebar/get_storage.svg"
+                      alt="get_storage"
+                      width="14"
+                      height="14"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div class="upgrade-progress">
+                <svg width="50" height="50" viewBox="0 0 36 36">
+                  <circle
+                    cx="18"
+                    cy="18"
+                    r="16"
+                    fill="none"
+                    stroke="#EBF2FC"
+                    stroke-width="3"
+                  />
+                  <circle
+                    cx="18"
+                    cy="18"
+                    r="16"
+                    fill="none"
+                    stroke="#3A81E4"
+                    stroke-width="3"
+                    stroke-dasharray="64 100"
+                    stroke-linecap="round"
+                    transform="rotate(-90 18 18)"
+                  />
+                  <text
+                    x="50%"
+                    y="54%"
+                    text-anchor="middle"
+                    font-size="9"
+                    fill="var(--primary)"
+                    font-weight="600"
+                  >
+                    64%
+                  </text>
+                </svg>
+              </div>
+            </div>
+          </a>
+
+          <div class="tooltip">Upgrade Plan</div>
+        </div>
+      </aside>
+
+      <main class="main-content" id="mainContent">
+        <div class="main-card">
+          <header class="header storage-header">
+            <div class="storage-left">
+              <img
+                src="assets/images/header/storage.svg"
+                alt="Storage"
+                class="storage-icon"
+              />
+              <div class="storage-info">
+                <div class="storage-text">
+                  <span class="header-title">Basic Storage</span>
+                  <span class="header-storage">50GB / 100GB</span>
+                </div>
+                <div class="storage-bar">
+                  <span class="storage-progress" style="width: 50%"></span>
+                </div>
+              </div>
+            </div>
+            <div class="storage-actions">
+              <div class="custom-dropdown help-dropdown">
+                <button class="dropdown-btn icon-btn" type="button">
+                  <img
+                    src="assets/images/header/question.svg"
+                    alt="Help"
+                    width="30"
+                    height="30"
+                  />
+                </button>
+                <ul class="dropdown-menu help-menu">
+                  <li><a href="privacypolicy.html">Privacy Policy</a></li>
+                  <li><a href="termsofuse.html">Terms of Use</a></li>
+                  <li><a href="#contact">Contact Us</a></li>
+                  <li><a href="#feedback">Send Feedback</a></li>
+                </ul>
+              </div>
+              <div class="custom-dropdown profile-dropdown">
+                <button class="dropdown-btn icon-btn" type="button">
+                  <img
+                    src="assets/images/header/profile.svg"
+                    alt="Profile"
+                    class="profile-img"
+                  />
+                </button>
+                <ul class="dropdown-menu profile-menu">
+                  <li><a href="editprofile.html">Edit Profile</a></li>
+                  <li><a href="changepassword.html">Change Password</a></li>
+                  <li><a href="#" data-logout="true">Logout</a></li>
+                </ul>
+              </div>
+            </div>
+          </header>
+
+          <div class="outlet-content">
+            <div class="welcome-icon">
+              <img
+                src="assets/images/home/logo_with_bg.svg"
+                alt="logo"
+                width="100"
+                height="100"
+              />
+            </div>
+            <h1 class="welcome-title">Welcome Back Tarun Patel</h1>
+            <p class="welcome-subtitle">
+              Turn imagination into impact with M'Clime AI-built to unlock
+              endless possibilities and transform documents into intelligent
+              results.
+            </p>
+
+            <div class="ask-section">
+              <div class="ask-input-wrapper">
+                <input
+                  type="text"
+                  class="ask-input"
+                  placeholder="Ask me anything"
+                />
+                <button class="ask-btn">
+                  <img src="assets/images/home/send.svg" alt="send" /> Send
+                </button>
+              </div>
+            </div>
+
+            <div class="response-section">
+              <div class="section-header">
+                <div class="response-title">
+                  <img src="assets/images/logos/logo_with_bg.svg" alt="logo" />
+                  <span>Response</span>
+                </div>
+                <div class="response-actions">
+                  <img src="assets/images/home/like.svg" alt="like" />
+                  <img src="assets/images/home/dislike.svg" alt="dislike" />
+                  <img src="assets/images/home/comment.svg" alt="comment" />
+                </div>
+              </div>
+              <h5>
+                Here's a clear and simple explanation of PAN number details with
+                an example 👇
+              </h5>
+
+              <div class="content-section">
+                <h3>What is PAN Card</h3>
+                <p>
+                  A PAN Card (Permanent Account Number) is an official
+                  identification card issued by the Income Tax Department of
+                  India. It contains a unique 10-character alphanumeric code
+                  used to track financial and tax-related activities.
+                </p>
+
+                <h3>What is My PAN Number</h3>
+                <p>
+                  A PAN Card (Permanent Account Number) is
+                  <strong class="pan-number">AAAA8888A</strong>. It contains a
+                  unique 10-character alphanumeric code used to track financial
+                  and tax-related activities.
+                </p>
+              </div>
+            </div>
+
+            <div class="suggested-section">
+              <div class="section-header">
+                <div class="response-title">
+                  <img src="assets/images/logos/logo_with_bg.svg" alt="logo" />
+                  <span>Suggested Files</span>
+                </div>
+                <div class="response-actions">
+                  <img src="assets/images/home/like.svg" alt="like" />
+                  <img src="assets/images/home/dislike.svg" alt="dislike" />
+                  <img src="assets/images/home/comment.svg" alt="comment" />
+                </div>
+              </div>
+              <div class="files-grid" id="filesGrid"></div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="components/sidebar/sidebar.js"></script>
+    <script src="assets/scripts/dropdown/dropdown.js"></script>
+    <script src="assets/scripts/files-data.js"></script>
+    <script src="assets/scripts/render-files.js"></script>
+    <script src="components/logout-modal/logout-modal.js"></script>
+  </body>
+</html>
