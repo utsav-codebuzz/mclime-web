@@ -11,10 +11,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
       if (input.type === "password") {
         input.type = "text";
-        img.src = "../../assets/images/auth/hide_eye.svg";
+        img.src = " assets/images/auth/hide_eye.svg";
       } else {
         input.type = "password";
-        img.src = "../../assets/images/auth/show_eye.svg";
+        img.src = " assets/images/auth/show_eye.svg";
       }
     });
   });

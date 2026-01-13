@@ -723,7 +723,7 @@ function renderGridViewStarred() {
           <div class="file-name-wrapper">
             <div class="file-name">${file.name}</div>
             <div class="file-actions" data-file-id="${file.id}">
-                <img src="../assets/images/common/three_dot.svg" class="three-dots" />
+                <img src="assets/images/common/three_dot.svg" class="three-dots" />
 
                 <ul class="dropdown-menu file-menu">
                   <li data-action="file_info"><img src="assets/images/common/action/info.svg" alt="info"/>File Information</li>
@@ -839,7 +839,7 @@ function renderListViewStarred() {
                 
                 <div class="file-actions" data-file-id="${file.id}">
                   <img
-                    src="../assets/images/common/three_dot.svg"
+                    src="assets/images/common/three_dot.svg"
                     class="three-dots"
                     alt="options"
                   />

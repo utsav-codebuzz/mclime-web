@@ -153,7 +153,7 @@ function renderGridViewStarred() {
             <div class="file-name">${file.name}</div>
             <div class="file-actions" data-file-id="${file.id}">
               <img
-                src="../assets/images/common/three_dot.svg"
+                src="assets/images/common/three_dot.svg"
                 class="three-dots"
                 alt="options"
               />
@@ -260,7 +260,7 @@ function renderListViewStarred() {
                 
                 <div class="file-actions" data-file-id="${file.id}">
                   <img
-                    src="../assets/images/common/three_dot.svg"
+                    src="assets/images/common/three_dot.svg"
                     class="three-dots"
                     alt="options"
                   />

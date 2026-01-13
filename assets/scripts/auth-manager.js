@@ -73,11 +73,11 @@ class AuthManager {
 
         if (input.type === "password") {
           input.type = "text";
-          img.src = "../../assets/images/auth/hide_eye.svg";
+          img.src = " assets/images/auth/hide_eye.svg";
           img.alt = "hide password";
         } else {
           input.type = "password";
-          img.src = "../../assets/images/auth/show_eye.svg";
+          img.src = " assets/images/auth/show_eye.svg";
           img.alt = "show password";
         }
       });
